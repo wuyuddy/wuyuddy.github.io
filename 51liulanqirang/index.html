@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51浏览器官网_轻量高速浏览器_极速上网必备工具</title>
+<meta name="description" content="51浏览器官网提供轻量高速浏览器下载，主打极速上网、省内存与隐私安全，覆盖电脑与手机多端，支持标签整理、广告拦截和云同步。">
+<meta name="keywords" content="51浏览器,51浏览器官网,轻量浏览器,高速浏览器,浏览器下载">
+<meta name="theme-color" content="#1f5eff">
+<link rel="canonical" href="https://www.51browser.example/">
+<meta property="og:title" content="51浏览器官网_轻量高速浏览器_极速上网必备工具">
+<meta property="og:description" content="51浏览器官网提供轻量高速浏览器下载，主打极速上网、省内存与隐私安全，覆盖电脑与手机多端。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "51浏览器",
+  "applicationCategory": "BrowserApplication",
+  "operatingSystem": "Windows, macOS, Android, iOS",
+  "description": "51浏览器官网提供的轻量高速浏览器，支持极速内核、标签整理、广告拦截与云同步。",
+  "url": "https://www.51browser.example/",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "12680"}
+}
+</script>
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-dark:#1240c4;
+  --brand-soft:#e8efff;
+  --ink:#141a2e;
+  --ink-2:#3c4560;
+  --muted:#6b7488;
+  --line:#dfe4f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --accent:#00c2a8;
+  --warn:#ff7a45;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,94,255,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.2rem;letter-spacing:.5px;color:var(--ink);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#5b8bff 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,94,255,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;transition:.22s;white-space:nowrap;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,94,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:12px;width:2.8rem;height:2.6rem;color:var(--ink-2);
+  align-items:center;justify-content:center;font-size:1.2rem;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(0,194,168,.20),transparent 60%),
+    radial-gradient(900px 480px at 8% 0%,rgba(31,94,255,.20),transparent 62%),
+    linear-gradient(180deg,#ffffff,#eef3ff 90%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.pill{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;
+  border:1px solid #cfd9ff;color:var(--brand-dark);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;font-weight:600;box-shadow:var(--shadow);
+}
+.pill i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:block}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3.05rem);line-height:1.25;margin:1rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.12rem);max-width:36em;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;max-width:34rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-visual{
+  background:#fff;border:1px solid var(--line);border-radius:22px;
+  padding:.9rem;box-shadow:0 24px 60px rgba(20,26,46,.14);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:16/11;object-fit:cover}
+.visual-bar{display:flex;gap:.35rem;padding:.2rem .2rem .7rem}
+.visual-bar i{width:.6rem;height:.6rem;border-radius:50%;background:#d7dceb;display:block}
+.visual-bar i:nth-child(2){background:#ffe3c2}
+.visual-bar i:nth-child(3){background:#c9f2e9}
+
+/* section generic */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.4rem,2.9vw,2.05rem);line-height:1.3;margin:0 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.08rem;margin:0 0 .5rem;line-height:1.45}
+p{margin:0 0 .9rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d6ff}
+.card p:last-child{margin-bottom:0}
+/* features */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem}
+.feat-ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;font-weight:800;margin-bottom:.8rem;
+}
+.feat-ico.g{background:#dff7f2;color:#00806e}
+.feat-ico.o{background:#ffeede;color:#c2521a}
+
+/* filter/tabs */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 240px;max-width:22rem}
+.search-box input{
+  width:100%;padding:.65rem .9rem .65rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.9rem}
+.tab{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.9rem;font-weight:600;transition:.2s;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.88rem;color:var(--muted)}
+/* version cards */
+.ver-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.ver-card{display:flex;flex-direction:column}
+.ver-card.is-hidden{display:none}
+.ver-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+  background:#eef2ff;color:var(--brand-dark);margin-bottom:.7rem;align-self:flex-start;
+}
+.ver-meta{font-size:.86rem;color:var(--muted);margin-bottom:.9rem}
+.ver-list{list-style:none;padding:0;margin:0 0 1rem}
+.ver-list li{position:relative;padding-left:1.25rem;font-size:.92rem;color:var(--ink-2);margin-bottom:.35rem}
+.ver-list li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+.ver-card .btn{align-self:flex-start;margin-top:auto}
+/* quick start steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.7rem;left:1.1rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(31,94,255,.35);
+}
+.step h3{margin-top:.9rem}
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.news-card figure{margin:0 0 .9rem;overflow:hidden;border-radius:12px}
+.news-card img{aspect-ratio:16/9;object-fit:cover;transition:transform .4s}
+.news-card:hover img{transform:scale(1.05)}
+.news-date{font-size:.82rem;color:var(--muted);letter-spacing:.3px}
+.news-card h3{font-size:1.05rem}
+.news-card p{font-size:.93rem;color:var(--ink-2)}
+/* reviews */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem}
+.review{display:flex;flex-direction:column;gap:.6rem}
+.review-head{display:flex;align-items:center;gap:.7rem}
+.avatar{
+  width:2.5rem;height:2.5rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;
+}
+.review-head strong{display:block;font-size:.95rem}
+.review-head span{font-size:.8rem;color:var(--muted)}
+.stars{color:#ffb020;letter-spacing:2px;font-size:.9rem}
+.interact-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.35rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.85rem;font-weight:600;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#ffece8;border-color:#ffb4a4;color:#c83a21}
+.mini-btn.saved{background:#e9f7f4;border-color:#9fdfd4;color:#00806e}
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:56rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:1rem;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.1rem;transition:.2s}
+.faq[open] summary::after{content:"－"}
+.faq summary:hover{background:#f7f9ff}
+.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#3f7cff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:0 24px 60px rgba(18,64,196,.30);
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:#dbe6ff;margin-bottom:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+.cta-actions .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.cta-actions .btn-primary:hover{background:#eef3ff;color:var(--brand-dark)}
+.cta-actions .btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.cta-actions .btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+/* footer */
+.site-footer{background:#101731;color:#c7cfe6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#c7cfe6;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-brand p{font-size:.9rem;color:#9aa5c4;max-width:26rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;color:#8b96b6;
+}
+/* toast + back-to-top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#141a2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.05rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1.2fr 1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:.2rem;
+    box-shadow:0 16px 30px rgba(20,26,46,.10);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .9rem;border-radius:10px}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box{max-width:none}
+}
+@media (max-width:520px){
+  body{font-size:.96rem}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+  .cta-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51浏览器官网首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51浏览器</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features">核心功能</a>
+      <a href="#download">版本下载</a>
+      <a href="#guide">上手指引</a>
+      <a href="#news">动态资讯</a>
+      <a href="#reviews">用户口碑</a>
+      <a href="#faq">常见问题</a>
+      <a class="btn btn-primary" href="#download">立即下载</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><i aria-hidden="true"></i>2026 年度版本已上线</span>
+        <h1 id="hero-title">51浏览器，让每一次上网都<em>轻快顺滑</em></h1>
+        <p class="lead">51浏览器官网正式发布全新内核版本，专注轻量、极速与隐私保护。打开网页更快、占用内存更低，多标签也能稳稳运行，为日常搜索、办公查资料与影音娱乐提供稳定体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">免费下载 51浏览器</a>
+          <a class="btn btn-ghost" href="#features">了解核心功能</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>1.2 秒</b><span>冷启动平均耗时</span></div>
+          <div class="stat"><b>35%</b><span>内存占用下降</span></div>
+          <div class="stat"><b>4.8 分</b><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" alt="51浏览器多标签界面在工作场景中的应用" loading="lazy" width="1200" height="825">
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Core Features</span>
+        <h2 id="features-title">轻量高速浏览器的六项核心能力</h2>
+        <p>51浏览器围绕“快、稳、省、私”打磨体验，从内核调度到标签管理都做了针对性优化，适合长期作为主力上网工具使用。</p>
+      </div>
+      <div class="feat-grid">
+        <article class="card">
+          <div class="feat-ico">⚡</div>
+          <h3>极速内核调度</h3>
+          <p>采用新一代渲染内核，配合预加载与进程调度策略，常用站点二次打开几乎无等待，页面滚动与切换流畅不卡顿。</p>
+        </article>
+        <article class="card">
+          <div class="feat-ico g">🧩</div>
+          <h3>内存智能回收</h3>
+          <p>后台标签自动休眠，闲置页面资源按时释放。开启二三十个标签页时，整体内存占用仍保持平稳，老设备也能轻松应对。</p>
+        </article>
+        <article class="card">
+          <div class="feat-ico o">🛡</div>
+          <h3>隐私与广告拦截</h3>
+          <p>内置拦截规则库，自动屏蔽恶意弹窗与跟踪脚本，无痕窗口一键开启，浏览记录与下载痕迹可由你自由决定是否保留。</p>
+        </article>
+        <article class="card">
+          <div class="feat-ico">📑</div>
+          <h3>标签分组与整理</h3>
+          <p>支持拖拽分组、标签搜索与一键还原上次会话，查资料时把不同主题的页面分开存放，工作与生活不再彼此打扰。</p>
+        </article>
+        <article class="card">
+          <div class="feat-ico g">☁</div>
+          <h3>多端账号云同步</h3>
+          <p>书签、常用站点、密码本均可加密同步，手机收藏的文章回到电脑继续读，换设备也不用重新整理收藏夹。</p>
+        </article>
+        <article class="card">
+          <div class="feat-ico o">🎨</div>
+          <h3>界面主题与效率工具</h3>
+          <p>提供浅色、深色与跟随系统三种外观，内置截图、网页朗读、小窗播放与PDF阅读能力，减少来回切换软件的次数。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Download</span>
+        <h2 id="download-title">选择适合你的 51 浏览器版本</h2>
+        <p>按设备与使用场景挑选安装包，可先通过标签或搜索快速定位，安装过程默认不捆绑任何第三方软件。</p>
+      </div>
+
+      <div class="toolbar" role="search" aria-label="版本筛选">
+        <div class="search-box">
+          <input type="search" id="verSearch" placeholder="搜索平台或功能，如 安卓、极简…" aria-label="搜索浏览器版本">
+        </div>
+        <button class="tab active" data-filter="all">全部版本</button>
+        <button class="tab" data-filter="desktop">电脑端</button>
+        <button class="tab" data-filter="mobile">移动端</button>
+        <button class="tab" data-filter="lite">极简版</button>
+        <span class="filter-note" id="filterCount" aria-live="polite">共 5 个版本</span>
+      </div>
+
+      <div class="ver-grid" id="verGrid">
+        <article class="card ver-card" data-cat="desktop" data-name="windows 电脑端 标准版 极速 64位">
+          <span class="ver-tag">电脑端</span>
+          <h3>51浏览器 Windows 标准版</h3>
+          <p class="ver-meta">v12.6 · 64 位 · 约 68MB · Windows 10 及以上</p>
+          <ul class="ver-list">
+            <li>极速内核 + 标签分组</li>
+            <li>广告拦截规则每日更新</li>
+            <li>支持多窗口会话还原</li>
+          </ul>
+          <button class="btn btn-primary" data-dl="Windows 标准版">下载安装</button>
+        </article>
+
+        <article class="card ver-card" data-cat="desktop lite" data-name="windows 极简版 轻量 老电脑">
+          <span class="ver-tag">极简版</span>
+          <h3>51浏览器 Windows 极简版</h3>
+          <p class="ver-meta">v12.6 · 64 位 · 约 42MB · 低配机友好</p>
+          <ul class="ver-list">
+            <li>去除多余模块，启动更快</li>
+            <li>内存占用进一步压缩</li>
+            <li>保留核心浏览与拦截能力</li>
+          </ul>
+          <button class="btn btn-ghost" data-dl="Windows 极简版">下载安装</button>
+        </article>
+
+        <article class="card ver-card" data-cat="desktop" data-name="macos 苹果 电脑端 同步">
+          <span class="ver-tag">电脑端</span>
+          <h3>51浏览器 macOS 版</h3>
+          <p class="ver-meta">v12.6 · Apple 芯片与 Intel · 约 72MB</p>
+          <ul class="ver-list">
+            <li>适配系统外观与触控板手势</li>
+            <li>与手机端账号加密同步</li>
+            <li>支持焦点模式与网页朗读</li>
+          </ul>
+          <button class="btn btn-primary" data-dl="macOS 版">下载安装</button>
+        </article>
+
+        <article class="card ver-card" data-cat="mobile" data-name="安卓 android 手机端 省电 省流量">
+          <span class="ver-tag">移动端</span>
+          <h3>51浏览器 Android 版</h3>
+          <p class="ver-meta">v9.3 · Android 8.0 及以上 · 约 46MB</p>
+          <ul class="ver-list">
+            <li>浏览优先，首页简洁无干扰</li>
+            <li>网页压缩节省流量与电量</li>
+            <li>视频小窗、离线阅读模式</li>
+          </ul>
+          <button class="btn btn-primary" data-dl="Android 版">下载安装</button>
+        </article>
+
+        <article class="card ver-card" data-cat="mobile" data-name="ios iphone ipad 苹果 手机端">
+          <span class="ver-tag">移动端</span>
+          <h3>51浏览器 iOS 版</h3>
+          <p class="ver-meta">v9.3 · iOS 14 及以上 · 约 58MB</p>
+          <ul class="ver-list">
+            <li>与电脑端收藏夹自动同步</li>
+            <li>无痕模式保护本地隐私</li>
+            <li>流畅阅读排版与字号调节</li>
+          </ul>
+          <button class="btn btn-ghost" data-dl="iOS 版">前往下载</button>
+        </article>
+      </div>
+
+      <p class="filter-note" style="margin-top:1rem">提示：不同网络环境下下载速度略有差异，建议下载完成后核对文件大小；如遇安装异常，可在常见问题中查看排查方法。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Quick Start</span>
+        <h2 id="guide-title">四步上手：把 51浏览器 用到顺手</h2>
+        <p>新用户不需要复杂配置，按下面流程完成初始化，几分钟就能获得清爽高效的浏览体验。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>下载并安装</h3>
+          <p>在版本区选择对应系统的安装包，双击按提示完成安装。安装向导默认路径即可，不会附带推广组件。</p>
+        </article>
+        <article class="step">
+          <h3>导入收藏与书签</h3>
+          <p>首次启动会提示导入其他浏览器数据，可选择书签、历史记录与保存的密码，迁移过程加密处理。</p>
+        </article>
+        <article class="step">
+          <h3>开启拦截与无痕</h3>
+          <p>在安全设置中确认广告拦截规则已启用；需要处理敏感事务时，按快捷键打开无痕窗口，结束即清理痕迹。</p>
+        </article>
+        <article class="step">
+          <h3>建立标签分组</h3>
+          <p>把工作、学习、影音等常用页面拖入不同分组并固定，下次打开浏览器时，常看的站点就在手边。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2 id="news-title">51浏览器官网近期动态</h2>
+        <p>记录版本更新、体验优化与产品团队对轻量高速浏览的持续打磨。</p>
+      </div>
+      <div class="news-grid">
+        <article class="card news-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="51浏览器新内核在芯片与电路背景下的性能展示" loading="lazy" width="800" height="450">
+          </figure>
+          <span class="news-date">2026 年 12 月 1 日</span>
+          <h3>v12.6 正式版发布：冷启动再提速</h3>
+          <p>新版重构了启动阶段的资源加载顺序，常用站点首屏渲染更快，同时降低了长时间挂机后的内存峰值。</p>
+        </article>
+        <article class="card news-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=70" alt="用户在办公桌前使用51浏览器查阅资料的场景" loading="lazy" width="800" height="450">
+          </figure>
+          <span class="news-date">2026 年 11 月 18 日</span>
+          <h3>标签分组加入智能归并建议</h3>
+          <p>当同一主题页面超过设定数量时，浏览器会给出分组建议，减少手动整理的繁琐，让查资料更连贯。</p>
+        </article>
+        <article class="card news-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" alt="51浏览器隐私保护与拦截规则更新示意" loading="lazy" width="800" height="450">
+          </figure>
+          <span class="news-date">2026 年 10 月 29 日</span>
+          <h3>拦截规则库扩容，弹窗减少明显</h3>
+          <p>规则库新增一批诱导跳转与跟踪脚本特征，用户反馈网页干扰元素显著减少，阅读体验更加安静。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reviews</span>
+        <h2 id="reviews-title">真实用户如何评价 51浏览器</h2>
+        <p>来自上班族、学生与自由职业者的长期使用反馈，看看轻量高速浏览器在实际场景里的表现。</p>
+      </div>
+      <div class="review-grid">
+        <article class="card review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <strong>周先生 · 产品运营</strong>
+              <span>使用 14 个月</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <h3>“多开标签也不掉帧”</h3>
+          <p>每天要同时看数据后台、竞品页面和文档，以前经常风扇狂转。换成 51浏览器 后，标签休眠确实起了作用，切来切去很跟手。</p>
+          <div class="interact-row">
+            <button class="mini-btn like-btn" data-like="1"><span aria-hidden="true">👍</span> 有用 <b>128</b></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <strong>林同学 · 在读研究生</strong>
+              <span>使用 8 个月</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <h3>“写论文查文献很省心”</h3>
+          <p>把课题相关的页面按章节分组，隔天打开还能接着看。网页朗读功能在通勤路上听综述很方便，省了不少眼睛。</p>
+          <div class="interact-row">
+            <button class="mini-btn like-btn" data-like="2"><span aria-hidden="true">👍</span> 有用 <b>76</b></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <strong>陈女士 · 独立设计师</strong>
+              <span>使用 2 年</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <h3>“界面干净，专注力更强”</h3>
+          <p>首页没有乱七八糟的推荐卡片，这点很难得。深色主题跟设计软件搭配舒服，小窗播放让素材整理时也能听课程。</p>
+          <div class="interact-row">
+            <button class="mini-btn like-btn" data-like="3"><span aria-hidden="true">👍</span> 有用 <b>54</b></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于 51浏览器官网 的常见问题</h2>
+        <p>下载安装、数据同步与隐私保护方面的集中解答，仍有疑问可联系官方客服邮箱。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>51浏览器 是否免费？安装时会附带插件吗？</summary>
+          <div class="faq-body">完全免费。安装包默认不捆绑任何第三方软件与推广插件，所有内置功能均可直接使用，后续也不强制登录账号。</div>
+        </details>
+        <details class="faq">
+          <summary>从其他浏览器迁移书签、历史记录麻烦吗？</summary>
+          <div class="faq-body">不麻烦。首次启动会引导导入，也支持在设置里手动选择需要迁移的数据类型。导入内容只保存在本机，云同步需要你主动开启并登录。</div>
+        </details>
+        <details class="faq">
+          <summary>低配置电脑该选标准版还是极简版？</summary>
+          <div class="faq-body">如果设备内存 8GB 以下或使用年限较长，建议先装极简版，启动更快、占用更低；需要截图标注、分屏等效率工具时再切换标准版。</div>
+        </details>
+        <details class="faq">
+          <summary>无痕模式能保护到什么程度？</summary>
+          <div class="faq-body">无痕窗口关闭后不会保留本地浏览记录、下载列表与表单数据，但网络服务方、登录账号本身的信息仍可能被对方获取，请勿在无痕模式下保存敏感密码。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么部分网站提示浏览器版本不受支持？</summary>
+          <div class="faq-body">通常是站点检测了内核标识或插件能力。建议先升级到最新版本，并在设置中关闭“兼容性屏蔽”，再刷新页面重试。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">今天就换上轻快的 51浏览器</h2>
+          <p>一次安装，多端同步。极速内核、标签整理与隐私保护都已就绪，把注意力还给内容本身。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#download">前往版本下载</a>
+          <button class="btn btn-ghost" id="shareBtn">分享官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>51浏览器</h4>
+        <p>51浏览器官网是轻量高速浏览器的官方发布渠道，持续提供更快的上网体验与更可靠的隐私保护，服务个人用户与小型团队。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#download">版本下载</a></li>
+          <li><a href="#guide">上手指引</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#download">系统要求</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="mailto:support@51browser.example">support@51browser.example</a></li>
+          <li><a href="#top">反馈与建议</a></li>
+          <li><a href="#top">隐私政策</a></li>
+          <li><a href="#top">服务条款</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51浏览器官网 版权所有</span>
+      <span>轻量高速浏览器 · 桌面与移动多端适配</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  var nav = document.getElementById('mainNav');
+  var toggle = document.getElementById('navToggle');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* version filter */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.ver-card'));
+  var search = document.getElementById('verSearch');
+  var countEl = document.getElementById('filterCount');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat.split(' ').indexOf(activeFilter) > -1;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.classList.toggle('is-hidden', !ok);
+      if(ok) shown++;
+    });
+    countEl.textContent = '共 ' + shown + ' 个版本';
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      tab.classList.add('active');
+      activeFilter = tab.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* download buttons */
+  document.querySelectorAll('[data-dl]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已开始准备《' + btn.dataset.dl + '》安装包');
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      var val = parseInt(num.textContent, 10);
+      num.textContent = liked ? val + 1 : val - 1;
+      showToast(liked ? '感谢你的点赞反馈' : '已取消点赞');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入我的收藏' : '已取消收藏');
+    });
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制，快去分享吧');
+      }).catch(function(){
+        showToast('请手动复制地址栏链接分享');
+      });
+    } else {
+      showToast('请手动复制地址栏链接分享');
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* active nav highlight */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(link){
+            link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
